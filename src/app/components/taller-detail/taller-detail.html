@@ -36,6 +36,22 @@
         </section>
 
         <section class="taller-detail__section">
+          <h2>Mirá la grabación</h2>
+          <div class="taller-detail__video">
+            <iframe
+              [src]="grabacionEmbedUrl"
+              title="Grabación del Taller 1"
+              loading="lazy"
+              allow="autoplay; fullscreen"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <a class="taller-detail__video-link" [href]="grabacionUrl" target="_blank" rel="noopener noreferrer">
+            Abrir en Google Drive
+          </a>
+        </section>
+
+        <section class="taller-detail__section">
           <h2>Horario por país</h2>
           <div class="timezone-table">
             <div class="timezone-row timezone-row--header">
